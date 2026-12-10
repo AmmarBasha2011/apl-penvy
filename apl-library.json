@@ -3,7 +3,7 @@
  "package": "penvy",
  "version": "1.0.0",
  "title": "مكتبة penvy للغة APL",
- "description": "مكتبة penvy للغة APL. كلمات عربية للغة APL تلف حزمة penvy.",
+ "description": "تهيئة بيئة تطوير لإطار Pyfony بأسماء عربية: الإعدادات وملفات toml والتحميل.",
  "entry": "penvy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
